@@ -1,0 +1,2 @@
+File in Write Mode ......-Hi ! I amm Penguin . I am 1 yr .old  
+File in Append Mode ......-I am a penguin. I am 1 year old.
